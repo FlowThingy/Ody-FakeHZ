@@ -94,7 +94,7 @@ This application uses **motion-compensated frame interpolation (MCFI)** to gener
 
 ## Development Status
 
-🚧 **In Active Development** 🚧
+❌ **Project is aborted** ❌
 
 Current version: **0.1.0-alpha**
 
